@@ -1,4 +1,4 @@
-module github.com/noPerfection/datatype
+module github.com/ara-foundation/datatype
 
 go 1.19
 

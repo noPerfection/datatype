@@ -1,10 +1,8 @@
-# noPerfection/datatype
+# Datatype
 
 This module consists of the data types used in all go modules such as Queue, KeyValue, Lists.
 
 Additionally it adds utility helper functions that are missing in standard go library.
-
-> License? **Public Domain**
 
 ### Queue
 
